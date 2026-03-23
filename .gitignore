@@ -48,5 +48,4 @@ Thumbs.db
 data/
 *.csv
 *.xlsx
-*.json
 *.parquet
